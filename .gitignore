@@ -1,0 +1,11 @@
+# entornos virtuales
+venv/
+
+# jupyter checkpoints
+.ipynb_checkpoints/
+
+# caché de Python
+__pycache__/
+
+# sistema
+.DS_Store
